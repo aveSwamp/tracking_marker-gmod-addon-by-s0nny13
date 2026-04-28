@@ -1,0 +1,6 @@
+{
+    "title": "tracking_marker",
+    "description": "utility for markup zones for player_tracker addon",
+    "type": "serverside",
+    "version": "0"
+}
